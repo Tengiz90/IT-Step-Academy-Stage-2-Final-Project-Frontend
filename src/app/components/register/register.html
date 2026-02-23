@@ -1,0 +1,11 @@
+<form id="register-form">
+<app-custom-input [label] = "'First Name'" [id]="'first-name'" [hasResponsiveHeight]="true" [type]="'inputWithClearButton'"></app-custom-input>
+<app-custom-input [label] = "'Last Name'" [id]="'last-name'" [hasResponsiveHeight]="true" [type]="'inputWithClearButton'"></app-custom-input>
+<app-custom-input [label] = "'Email'" [id]="'email'" [hasResponsiveHeight]="true" [type]="'inputWithClearButton'"></app-custom-input>
+<app-custom-input [label] = "'Password'" [id]="'password'" [hasResponsiveHeight]="true" [type]="'password'"></app-custom-input>
+<app-custom-input [label] = "'Repeat Password'" [id]="'repeat-password'" [hasResponsiveHeight]="true" [type]="'password'"></app-custom-input>
+<app-custom-date-picker [label]="'Birthday'" ></app-custom-date-picker>
+<app-custom-button [label] = "'Register'" [type]="'sumbit'"></app-custom-button>
+
+</form>
+<a [routerLink]="'/login'">Already registered? Login</a>

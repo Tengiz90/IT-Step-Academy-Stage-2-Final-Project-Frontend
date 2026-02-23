@@ -1,0 +1,23 @@
+<div class="date-picker-container">
+  <label>{{label}}</label>
+  <div class="dropdowns">
+    
+    <select [(ngModel)]="day" [class.is-placeholder]="day === null">
+      <option [ngValue]="null" disabled selected hidden>Day</option>
+      <option *ngFor="let d of days" [value]="d">{{ d }}</option>
+    </select>
+
+    <select [(ngModel)]="month" (ngModelChange)="updateDays()" [class.is-placeholder]="month === null">
+      <option [ngValue]="null" disabled selected hidden>Month</option>
+      <option *ngFor="let m of months" [value]="m.value">{{ m.name }}</option>
+    </select>
+
+    <select [(ngModel)]="year" (ngModelChange)="updateDays()" [class.is-placeholder]="year === null">
+      <option [ngValue]="null" disabled selected hidden>Year</option>
+      <option *ngFor="let y of years" [value]="y">{{ y }}</option>
+    </select>
+    
+  </div>
+
+  <p *ngIf="selectedDate">Selected Date: {{ selectedDate }}</p>
+</div>
